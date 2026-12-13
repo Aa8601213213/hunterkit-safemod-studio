@@ -1,8 +1,8 @@
 # HunterKit SafeMod Studio — Zero-Residue MHWilds/World Mod Switcher & Crash Doctor
 
-[![Browse & Download Free (Name Your Own Price) on itch.io](https://img.shields.io/badge/Download_on_itch.io-Free_%2F_Name_Your_Own_Price-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://yjynkiaw.itch.io/)
+[![Browse & Download Free (Name Your Own Price) on itch.io](https://img.shields.io/badge/Download_on_itch.io-Free_%2F_Name_Your_Own_Price-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://yjynkiaw.itch.io/hunterkit-safemod-studio)
 
-> **Official Download (Free / Name Your Own Price on itch.io):** [https://yjynkiaw.itch.io/](https://yjynkiaw.itch.io/)  
+> **Official Download (Free / Name Your Own Price on itch.io):** [https://yjynkiaw.itch.io/hunterkit-safemod-studio](https://yjynkiaw.itch.io/hunterkit-safemod-studio)  
 > Portable Windows build is hosted exclusively on **itch.io** ($0 or optional donation to support development). No GitHub binary attachments.
 
 [![GitHub Issues](https://img.shields.io/badge/Feedback_%26_Support-GitHub_Issues-24292F?style=for-the-badge&logo=github)](https://github.com/Aa8601213213/hunterkit-safemod-studio/issues)
@@ -20,7 +20,7 @@ Dropping mods straight into your Monster Hunter folder leads to **leftover `.pak
 
 **HunterKit SafeMod Studio** solves this using **pure Win32 NTFS hardlinks (`CreateHardLinkW`)**—keeping every mod isolated in `ModsVault/<ModName>/` so you can flip between a full modded profile and **100% Pure Vanilla** in under **0.2 seconds** with **zero extra disk space**.
 
-👉 **[Download HunterKit SafeMod Studio on itch.io (Free / Name Your Own Price on itch.io)](https://yjynkiaw.itch.io/)**
+👉 **[Download HunterKit SafeMod Studio on itch.io (Free / Name Your Own Price on itch.io)](https://yjynkiaw.itch.io/hunterkit-safemod-studio)**
 
 ---
 
