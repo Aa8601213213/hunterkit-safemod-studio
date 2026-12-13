@@ -1,8 +1,10 @@
 # HunterKit SafeMod Studio — Zero-Residue MHWilds/World Mod Switcher & Crash Doctor
 
-[![Get HunterKit on itch.io](https://img.shields.io/badge/Get_HunterKit_on_itch.io-%248.99_One--Time-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white)](https://yjynkiaw.itch.io/hunterkit-safemod-studio)
-[![Platform Windows 10/11](https://img.shields.io/badge/Platform-Windows_10%2F11_64--bit-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://yjynkiaw.itch.io/hunterkit-safemod-studio)
-[![Pure NTFS Hardlinks](https://img.shields.io/badge/Architecture-Pure_NTFS_Hardlinks_(0_Hooks)-2EA44F?style=for-the-badge)](https://yjynkiaw.itch.io/hunterkit-safemod-studio)
+[![Browse & Download Free (Name Your Own Price) on itch.io](https://img.shields.io/badge/Download_on_itch.io-Free_%2F_Name_Your_Own_Price-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://yjynkiaw.itch.io/)
+
+> **Official Download (Free / Name Your Own Price on itch.io):** [https://yjynkiaw.itch.io/](https://yjynkiaw.itch.io/)  
+> Portable Windows build is hosted exclusively on **itch.io** ($0 or optional donation to support development). No GitHub binary attachments.
+
 [![GitHub Issues](https://img.shields.io/badge/Feedback_%26_Support-GitHub_Issues-24292F?style=for-the-badge&logo=github)](https://github.com/Aa8601213213/hunterkit-safemod-studio/issues)
 
 > **100% pure filesystem NTFS hardlink mod switcher for *Monster Hunter Wilds* & *Monster Hunter: World*.**  
@@ -18,7 +20,7 @@ Dropping mods straight into your Monster Hunter folder leads to **leftover `.pak
 
 **HunterKit SafeMod Studio** solves this using **pure Win32 NTFS hardlinks (`CreateHardLinkW`)**—keeping every mod isolated in `ModsVault/<ModName>/` so you can flip between a full modded profile and **100% Pure Vanilla** in under **0.2 seconds** with **zero extra disk space**.
 
-👉 **[Download HunterKit SafeMod Studio on itch.io ($8.99 One-Time)](https://yjynkiaw.itch.io/hunterkit-safemod-studio)**
+👉 **[Download HunterKit SafeMod Studio on itch.io (Free / Name Your Own Price on itch.io)](https://yjynkiaw.itch.io/)**
 
 ---
 
@@ -36,8 +38,8 @@ Dropping mods straight into your Monster Hunter folder leads to **leftover `.pak
 - Scans `natives/` and `reframework/` across all enabled mods to catch silent file collisions before launch.
 - Audits **`Game.exe` vs `dinput8.dll` timestamps** to detect outdated **REFramework** DLLs that cause instant post-patch crashes, safely quarantines stale DLLs, and creates local save backup snapshots.
 
-### 4. 40+ Skill Encyclopedia & Talisman Max-Roll Evaluator (`F11` EN/中文)
-- Built-in bilingual (**English ↔ 简体中文**, `F11` instant toggle) reference covering **40+ core combat & utility skills**.
+### 4. 40+ Skill Encyclopedia & Talisman Max-Roll Evaluator (`F11` EN/)
+- Built-in bilingual (**English ↔ **, `F11` instant toggle) reference covering **40+ core combat & utility skills**.
 - Evaluates talisman rolls against max caps and **equivalent Lv2 / Lv3 Decoration slot value**, grading drops with clear **`S / A / B / C`** ratings.
 
 ---
@@ -69,6 +71,5 @@ Open a ticket in **[GitHub Issues](https://github.com/Aa8601213213/hunterkit-saf
 
 <div align="center">
 
-[![Download HunterKit on itch.io](https://img.shields.io/badge/Download_HunterKit_on_itch.io-%248.99_One--Time-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white)](https://yjynkiaw.itch.io/hunterkit-safemod-studio)
 
 </div>
